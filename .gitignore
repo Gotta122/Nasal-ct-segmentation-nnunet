@@ -1,0 +1,53 @@
+# Python基础
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# 深度学习相关（绝对不要上传！）
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.h5
+*.weights
+logs/
+runs/
+checkpoints/
+outputs/
+results/
+predictions/
+
+# 医学影像数据集（绝对不要上传！）
+data/
+dataset/
+raw_data/
+processed_data/
+train/
+val/
+test/
+*.nii.gz
+*.dcm
+*.png
+*.jpg
+*.npy
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感信息
+.env
+config_local.py
+secrets/

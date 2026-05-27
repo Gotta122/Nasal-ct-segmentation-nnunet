@@ -1,0 +1,12 @@
+# 建议先按服务器 CUDA 版本安装 PyTorch，再执行：
+# pip install -r requirements.txt
+# 例如（CUDA 12.1）：
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+torch
+torchvision
+numpy
+opencv-python-headless
+albumentations
+pynrrd
+tqdm
